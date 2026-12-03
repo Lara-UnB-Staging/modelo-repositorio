@@ -54,6 +54,19 @@ Equipamentos, conexões, pinagem, portas e tópicos ROS que o projeto usa. Exemp
 | Porta | `COM3` no Windows, `/dev/ttyACM0` no Linux |
 | Tópico publicado | `/imu/orientacao` (`sensor_msgs/Imu`, 100 Hz) |
 
+## Ambiente testado
+
+Onde o projeto funcionou pela última vez. Atualize sempre que testar de novo: é o que permite rodar o projeto daqui
+a alguns anos, mesmo depois que essas versões perderem o suporte.
+
+| Item | Versão |
+|---|---|
+| Sistema operacional | Ubuntu 24.04 |
+| Python | 3.12 |
+| ROS | ROS 2 Jazzy (ou "não usa") |
+| Placa e firmware | ex.: ESP32 com PlatformIO `espressif32@6.9.0` (ou "não usa") |
+| Último teste | dd/mm/aaaa, por quem |
+
 ## Como contribuir
 
 Siga o [guia de contribuição do LARA](https://github.com/Lara-UnB-Staging/.github/blob/main/CONTRIBUTING.md). Antes de
