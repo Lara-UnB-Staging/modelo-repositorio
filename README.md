@@ -33,7 +33,19 @@ No Linux ou macOS, troque a ativação por `source .venv/bin/activate`.
 python src/principal.py --config config/config.example.yaml
 ```
 
-O que deve aparecer: descreva a saída esperada ou coloque um print.
+O que deve aparecer: descreva a saída esperada.
+
+## Demonstração
+
+Mostre o projeto funcionando: é a prova para quem vai continuar o trabalho e o que faz o repositório servir de
+portfólio. Vale foto da montagem, GIF ou vídeo curto do robô, gráfico de resultado ou a saída real de um comando,
+com a data. Guarde as imagens em `docs/midia/` e vídeos longos no YouTube, com o link aqui.
+
+![Montagem do sensor no triciclo](docs/midia/exemplo.png)
+
+| O que | Resultado | Como reproduzir |
+|---|---|---|
+| ex.: erro da orientação parado por 10 min | ex.: deriva de 0,8° | `python src/principal.py --teste-deriva` |
 
 ## Estrutura
 
@@ -67,6 +79,10 @@ a alguns anos, mesmo depois que essas versões perderem o suporte.
 | Placa e firmware | ex.: ESP32 com PlatformIO `espressif32@6.9.0` (ou "não usa") |
 | Último teste | dd/mm/aaaa, por quem |
 
+Se o projeto usa uma versão sem suporte (ROS 1, Python 2), escreva **por quê**, por exemplo: "ROS 1 Noetic: o driver
+do sensor só existe para ROS 1". É permitido, mas precisa estar escrito. Veja o
+[`exemplo-ros1`](https://github.com/Lara-UnB-Staging/exemplo-ros1).
+
 ## Como contribuir
 
 Siga o [guia de contribuição do LARA](https://github.com/Lara-UnB-Staging/.github/blob/main/CONTRIBUTING.md). Antes de
@@ -74,7 +90,9 @@ juntar na `main`, confira o [checklist](https://github.com/Lara-UnB-Staging/.git
 
 ## Como citar
 
-Use o botão **Cite this repository** (arquivo `CITATION.cff`).
+Use o botão **Cite this repository** (arquivo `CITATION.cff`). Para ter um DOI, ligue o repositório ao
+[Zenodo](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content): cada
+*release* vira uma versão arquivada e citável, que continua existindo mesmo se o repositório mudar de lugar.
 
 ## Licença
 
